@@ -111,7 +111,7 @@ faers-signal-detection/
 ## Setup & Usage
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/faers-signal-detection.git
+git clone https://github.com/AbhishekKale97/faers-signal-detection.git
 cd faers-signal-detection
 
 # Install dependencies
